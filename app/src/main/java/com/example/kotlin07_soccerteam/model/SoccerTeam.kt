@@ -5,7 +5,7 @@ import kotlinx.parcelize.Parcelize
 
 @Parcelize
 data class SoccerTeam(
-    val nome: String,
+    val name: String,
     val city: String,
     val state: String,
     val imageResId: Int
